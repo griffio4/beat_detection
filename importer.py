@@ -35,7 +35,3 @@ def mass_import() -> list[tuple[np.array, np.array, int]]:
             beats = get_beats(beat_filenames[i])
             data.append([audio, beats, sample_rate])
     return data
-
-
-data = mass_import()
-print(data)
